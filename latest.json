@@ -1,10 +1,10 @@
 {
-  "schema_version": 1,
-  "product_id": "com.lca.desktop",
-  "channel": "stable",
-  "version": "2.3.2",
-  "package_url": "https://github.com/dm0203mj-alt/lca-updates/releases/download/v1.5.2/LCA-1.5.2-x64.lcaupdate",
-  "sha256": "88b800ffe475415eaad09d1199c1ec26ab136097ba69ec5add166990fb6153cc",
-  "bytes": 398845320,
-  "published_at": "2026-12-20T03:35:40.2316434+00:00"
+    "schema_version":  1,
+    "product_id":  "com.lca.desktop",
+    "channel":  "stable",
+    "version":  "2.3.3",
+    "package_url":  "https://github.com/dm0203mj-alt/lca-updates/releases/download/v1.5.3/LCA-1.5.3-x64.lcaupdate",
+    "sha256":  "42bbe3afe4a9a169bad49843224fdd94ff2fe1b941cc25bdffac59f80a325e69",
+    "bytes":  398857305,
+    "published_at":  "2026-12-22T13:26:38.8725076+00:00"
 }
